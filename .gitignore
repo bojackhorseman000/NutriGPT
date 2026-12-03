@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+**/__pycache__/
+backend/quota.sqlite3
+.env
+*.jks
+*.keystore
