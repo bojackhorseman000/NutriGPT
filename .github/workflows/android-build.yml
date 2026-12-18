@@ -1,7 +1,7 @@
 name: Build Android and Wear OS APKs
 on:
   push:
-    branches: [main]
+    branches: [main, feature/meal-journal-v03]
   workflow_dispatch:
 permissions:
   contents: read
